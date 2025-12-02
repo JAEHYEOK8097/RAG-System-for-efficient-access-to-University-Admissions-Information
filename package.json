@@ -1,0 +1,18 @@
+{
+  "name": "university-admissions-rag-chatbot",
+  "version": "1.0.0",
+  "description": "Efficient Access to University Admissions Information - RAG Chatbot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["rag", "chatbot", "university", "admissions"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0"
+  }
+}
+

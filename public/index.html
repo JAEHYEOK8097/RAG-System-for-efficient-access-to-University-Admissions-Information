@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Admissions RAG Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 사이드바 -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="project-title">Efficient Access to University Admissions Information</div>
+        </div>
+        <div class="sidebar-content">
+            <button class="new-chat-btn" id="newChatBtn">
+                <span>+</span> 새 대화
+            </button>
+            <div class="chat-history" id="chatHistory">
+                <!-- 채팅 히스토리가 여기에 표시됩니다 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 메인 채팅 영역 -->
+    <div class="main-content">
+        <div class="chat-container" id="chatContainer">
+            <!-- 초기 메시지 -->
+            <div class="welcome-message">
+                <h2>원하는 대학 정보를 입력하세요</h2>
+            </div>
+        </div>
+
+        <!-- 입력 영역 -->
+        <div class="input-container">
+            <div class="input-wrapper">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="무엇이든 물어보세요" 
+                    rows="1"
+                    maxlength="1000"
+                ></textarea>
+                <button id="sendBtn" class="send-button" disabled>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M2 10L18 2L12 10L18 18L2 10Z" fill="currentColor"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="input-footer">
+                <span class="disclaimer">답변은 대학 편입 요강을 기반으로 생성됩니다.</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
