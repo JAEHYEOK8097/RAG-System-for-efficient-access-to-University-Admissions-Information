@@ -904,6 +904,15 @@ MIT License
 
 ---
 
+### 🧑‍💻 Contributors
+
+| Student ID | GitHub ID | Name |
+|:----------:|:---------:|:----:|
+| 2022091230 | JAEHYEOK8097 | 신재혁 |
+| 2022013027 | Wlsflfh | 진리로 |
+
+---
+
 **프로젝트 제목**: Efficient Access to University Admissions Information
 
 **작성일**: 2024년 12월
